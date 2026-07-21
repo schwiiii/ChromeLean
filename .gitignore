@@ -1,0 +1,11 @@
+# Transcript / msiexec logs. These embed the local username and machine name
+# in their headers -- never commit them.
+*.log
+
+# Installers. lib-chrome.ps1 caches a ~150 MB MSI outside this folder by
+# default, but guard against it ever being pointed in here.
+*.msi
+*.exe
+
+# Machine-specific path overrides. Local layout is nobody else's business.
+config.local.ps1
